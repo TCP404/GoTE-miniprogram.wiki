@@ -17,7 +17,7 @@ GoTE的定位就是面向在校大学生提供一个分享出行信息的平台�
 
 ### 功能模块的层次结构：
 
-   ![GoTE功能结构图](README/GoTE功能结构图.jpg)
+   ![GoTE功能结构图](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/GoTE功能结构图.jpg)
 
 ### 使用流程：
 
