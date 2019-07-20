@@ -21,15 +21,15 @@ GoTE的定位就是面向在校大学生提供一个分享出行信息的平台�
 
 ### 使用流程：
 
-   ![操作流程图](README/操作流程图.png)
+   ![操作流程图](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/操作流程图.png)
 
 # 第三章     详细设计
 
 ### 界面设计：
 
-![界面设计1](README/界面设计1.png)
+![界面设计1](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/界面设计1.png)
 
-![界面设计2](README/界面设计2.png)
+![界面设计2](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/界面设计2.png)
 
 * GoTE是以学校为据点，将行程分为出发和回校两大。这里采用两个差别较大的色系，以便用户区分哪些是从学校出发，哪些是返回学校.
 * 为了界面的简洁，行程卡片上只放置少量关键信息，点击卡片出现弹窗显示该行程的所有具体信息。
@@ -37,7 +37,7 @@ GoTE的定位就是面向在校大学生提供一个分享出行信息的平台�
 
 ### 数据库设计：
 
- ![数据库设计](README/数据库设计.png)    
+ ![数据库设计](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/数据库设计.png)    
 
  
 
@@ -53,7 +53,7 @@ GoTE的定位就是面向在校大学生提供一个分享出行信息的平台�
 
 ​    内容安全算法采用敏感词库，将用户输入的内容传进过滤算法中，如果内容中包含敏感词库的任一个词，则返回false，验证不通过。
 
-​     ![敏感词过滤算法](README/敏感词过滤算法.png)
+​     ![敏感词过滤算法](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/敏感词过滤算法.png)
 
 # 第四章     测试报告
 
@@ -94,7 +94,7 @@ CPU 配置: AMD Ryzen 5 2500U @2.00 GHZ，
 
 ### 实机测试：
 
-   ![测试报告](README/测试报告.png)
+   ![测试报告](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/测试报告.png)
 
 ### 技术指标：
 
