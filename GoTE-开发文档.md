@@ -75,7 +75,7 @@ CPU 配置: AMD Ryzen 5 2500U @2.00 GHZ，
 
 测试完成日期：2019年4月18日。
 
-参考资料：小程序指南         <https://developers.weixin.qq.com/miniprogram/dev/index.html> 
+参考资料：[小程序指南](https://developers.weixin.qq.com/miniprogram/dev/index.html) 
 
  
 
@@ -112,17 +112,17 @@ CPU 配置: AMD Ryzen 5 2500U @2.00 GHZ，
 1. 请安装微信web开发者工具，可于[微信官网](https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html)下载，建议下载：稳定版[Stable Build](https://developers.weixin.qq.com/miniprogram/dev/devtools/stable.html) (1.02.1902010)。下载地址：<https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html
 2. 安装后请使用微信登录 -> 选择小程序 -> 导入项目（项目根目录为GoTE _v1.1，若无自动填充AppID，可使用测试号）
 
-   ![安装说明1](README/安装说明1.png)
+   ![安装说明1](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/安装说明1.png)
 
 3. 进入编辑界面后请点击右上角“详情”按钮，选择调试基础库为 **2.6.5**   
 
-![安装说明2](README/安装说明2.png)
+![安装说明2](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/安装说明2.png)
 
 如登录后进入首页无任何数据时：
 
 1. 可尝试点击工具栏左边的云开发按钮
 
-   ![安装说明3](README/安装说明该3.png)
+   ![安装说明3](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/安装说明该3.png)
 
 在数据库中添加两个集合，集合名字分别为 **gzHuaXia**  和 **user**
 
@@ -132,7 +132,7 @@ CPU 配置: AMD Ryzen 5 2500U @2.00 GHZ，
 
 * user 集合的权限设置为 **仅创建者及管理员可读写**
 
-2. 可尝试自行发布：依次点击右下角【蓝色+号按钮】![](README/pub.png)   ，最左边的【火箭按钮】 ![](README/publish.png)  ，点击后跳转至发布页面。填写相应信息后点击最底下的【飞机按钮】即可提交。
+2. 可尝试自行发布：依次点击右下角【蓝色+号按钮】![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/pub.png)   ，最左边的【火箭按钮】 ![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/publish.png)  ，点击后跳转至发布页面。填写相应信息后点击最底下的【飞机按钮】即可提交。
 
 ### 典型使用流程：
 
@@ -142,19 +142,19 @@ CPU 配置: AMD Ryzen 5 2500U @2.00 GHZ，
 
 2. 点击行程卡片即可在弹窗中查看详细信息，点击弹窗的底部右边的【加入按钮】即可加入行程。
 
-3. 点击页面右下角的【蓝色+号按钮】![](README/pub.png)   ，在弹出的按钮组中点击最左边火箭图案的【发布按钮】   ，即可进入发布页面进行发布信息。
+3. 点击页面右下角的【蓝色+号按钮】![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/pub.png)   ，在弹出的按钮组中点击最左边火箭图案的【发布按钮】   ，即可进入发布页面进行发布信息。
 
-4. 点击按钮组中最右边的小人图案的【我的按钮】![](README/mine.png)   ，即可进入“我的”页面查看和管理已发布/加入的行程。
+4. 点击按钮组中最右边的小人图案的【我的按钮】![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/mine.png)   ，即可进入“我的”页面查看和管理已发布/加入的行程。
 
-5. 点击按钮组中中间的齿轮图案的【设置按钮】![](README/setting.png)   ，即可进入设置页面。
+5. 点击按钮组中中间的齿轮图案的【设置按钮】![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/setting.png)   ，即可进入设置页面。
 
 6. 在“我的”页面中，点击发布的行程可进行编辑或删除操作。 
 
-    ![](README/我的发布.png)
+    ![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/我的发布.png)
 
 7. 在“我的”页面中，点击“我的加入”选项，点击加入的行程可查看行程详情或联系行程发起人。
 
-    ![](README/我的加入.png)
+    ![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/我的加入.png)
 
  
 
