@@ -1,1 +1,1 @@
-Welcome to the GoTE-miniprogram wiki!
+Please move to [devlopment docutational](https://github.com/TCP404/GoTE-miniprogram/wiki/GoTE-%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3)
