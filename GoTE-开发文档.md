@@ -142,7 +142,7 @@ CPU 配置: AMD Ryzen 5 2500U @2.00 GHZ，
 
 2. 点击行程卡片即可在弹窗中查看详细信息，点击弹窗的底部右边的【加入按钮】即可加入行程。
 
-3. 点击页面右下角的【蓝色+号按钮】![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/pub.png)   ，在弹出的按钮组中点击最左边火箭图案的【发布按钮】   ，即可进入发布页面进行发布信息。
+3. 点击页面右下角的【蓝色+号按钮】![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/pub.png)   ，在弹出的按钮组中点击最左边火箭图案的【发布按钮】 ![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/publish.png) ，即可进入发布页面进行发布信息。
 
 4. 点击按钮组中最右边的小人图案的【我的按钮】![](https://raw.githubusercontent.com/TCP404/Picgo/master/GoTE-miniprogram-wiki/mine.png)   ，即可进入“我的”页面查看和管理已发布/加入的行程。
 
